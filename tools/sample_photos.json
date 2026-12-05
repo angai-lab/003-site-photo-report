@@ -1,0 +1,29 @@
+[
+ {"id":"a01","prompt":"Wide view of a flat rooftop of a mid-size office building in a Japanese city with four large commercial air conditioner outdoor units lined up on steel frames, piping with gray insulation along the floor, overcast sky."},
+ {"id":"a02","prompt":"Close-up of the back of a commercial air conditioner outdoor unit showing aluminum heat exchanger fins heavily clogged with gray dust and lint, rooftop setting."},
+ {"id":"a03","base":"a02","prompt":"The same outdoor unit after cleaning: the aluminum heat exchanger fins are clean, bright and free of dust, slightly wet from rinsing."},
+ {"id":"a04","prompt":"Close-up of a refrigerant manifold gauge set with blue and red hoses connected to the service ports of an air conditioner outdoor unit on a rooftop, gauge faces angled away so numbers are not legible."},
+ {"id":"a05","prompt":"Opened electrical compartment of a commercial air conditioner outdoor unit showing tidy wiring, terminal blocks and a contactor, with a clamp meter hanging on one cable, labels blurred."},
+ {"id":"a06","prompt":"Ceiling cassette type indoor air conditioner unit in an office with its grille opened downward, revealing a mesh filter thickly covered in gray dust, photographed from below.","size":"1024x1536"},
+ {"id":"a07","base":"a06","prompt":"The same ceiling cassette indoor unit with the grille opened, now with a perfectly clean washed mesh filter installed.","size":"1024x1536"},
+ {"id":"a08","prompt":"Drain pipe outlet of an air conditioner on a rooftop with a small puddle and green algae stain around a clogged drain, close-up, concrete floor."},
+ {"id":"a09","base":"a08","prompt":"The same drain pipe outlet after cleaning: algae stain scrubbed away, drain clear, concrete floor clean and nearly dry."},
+
+ {"id":"b01","prompt":"Interior of a small quiet Japanese cafe before opening hours, wooden tables and chairs, cream wallpaper wall along the seating area, warm lighting, wide shot."},
+ {"id":"b02","prompt":"Close-up of a cream wallpapered wall in a cafe where the wallpaper seam is peeling and curling at the corner near the baseboard, with scuff marks and a small tear."},
+ {"id":"b03","base":"b02","prompt":"The same wall corner after repair: new smooth cream wallpaper neatly applied, seams invisible, no scuffs, clean baseboard."},
+ {"id":"b04","prompt":"Wooden flooring in a cafe with deep scratches and a worn dull patch where chair legs have dragged, close-up from standing height, table legs at the edge of frame."},
+ {"id":"b05","base":"b04","prompt":"The same wooden flooring after repair and recoating: scratches filled, even satin finish, the worn patch gone."},
+ {"id":"b06","prompt":"Renovation work in progress inside a small cafe: floor and furniture protected with blue masking sheets and tape, a stepladder, a paste brush and rolls of wallpaper on a work board, no people."},
+ {"id":"b07","prompt":"Close-up of a white baseboard along a cafe wall with a cracked and detached section and a gap to the floor.","size":"1024x1536"},
+ {"id":"b08","base":"b07","prompt":"The same baseboard after repair: the section replaced, tightly fitted to the wall and floor, clean white caulk line.","size":"1024x1536"},
+
+ {"id":"c01","prompt":"Front of an ordinary Japanese detached house with a low concrete block wall, a dark metal fence on top and a small metal gate, seen from the street on a clear day, no nameplate."},
+ {"id":"c02","prompt":"Close-up of a dark brown metal fence on a concrete block wall, paint flaking with orange rust spots along the lower rail and posts."},
+ {"id":"c03","base":"c02","prompt":"The same metal fence after rust removal and repainting: smooth uniform dark brown paint, no rust, no flaking."},
+ {"id":"c04","prompt":"Close-up of a rusty, sagging hinge on a small metal garden gate attached to a concrete post, the gate hanging slightly crooked.","size":"1024x1536"},
+ {"id":"c05","base":"c04","prompt":"The same gate with a new stainless steel hinge installed, the gate hanging straight and aligned.","size":"1024x1536"},
+ {"id":"c06","prompt":"Concrete block garden wall with a long hairline crack running diagonally across several blocks and a little white efflorescence, close-up."},
+ {"id":"c07","base":"c06","prompt":"The same concrete block wall after repair: the crack filled with repair mortar and smoothed, slightly different gray tone along the filled line."},
+ {"id":"c08","prompt":"Work in progress on a metal fence: a section sanded down to bare metal with gray anti-rust primer partly applied, a wire brush, sandpaper and a small paint can with a brush resting on a drop cloth on the ground, no people."}
+]

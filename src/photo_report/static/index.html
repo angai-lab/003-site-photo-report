@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>現場報告書</title>
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="案件の一覧へ"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">現場報告書</span></a>
+  <div class="top-note"><svg class="ic" aria-hidden="true"><use href="/static/icons.svg#lock"/></svg><span>この PC の中だけで動いています</span></div>
+  <button class="btn ghost" id="open-settings" type="button"><svg class="ic" aria-hidden="true"><use href="/static/icons.svg#gear"/></svg><span>発行者の設定</span></button>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+<dialog id="dlg-settings" class="dlg" aria-labelledby="dlg-settings-t">
+  <form method="dialog" class="dlg-body" id="form-settings">
+    <h2 id="dlg-settings-t">発行者の設定</h2>
+    <p class="hint">報告書の下に入る、自社の名前と連絡先です。すべての案件で共通です。</p>
+    <label class="field"><span class="lab">会社名・屋号</span><input name="company" maxlength="80" autocomplete="off" required></label>
+    <label class="field"><span class="lab">住所・連絡先 <em class="opt">任意</em></span><input name="contact" maxlength="80" autocomplete="off"></label>
+    <div class="dlg-foot"><button class="btn" type="button" data-close>やめる</button><button class="btn primary" type="submit">保存する</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-approve" class="dlg" aria-labelledby="dlg-approve-t">
+  <form method="dialog" class="dlg-body" id="form-approve">
+    <h2 id="dlg-approve-t">この内容で承認しますか</h2>
+    <dl class="facts" id="approve-facts"></dl>
+    <p class="hint">承認すると、いまの内容が版として固定されます。あとで直した場合は次の版になり、この版は残ります。</p>
+    <label class="field"><span class="lab">承認する人の名前</span><input name="approver" maxlength="80" autocomplete="off" required></label>
+    <div class="dlg-foot"><button class="btn" type="button" data-close>戻って見直す</button><button class="btn primary" type="submit"><svg class="ic" aria-hidden="true"><use href="/static/icons.svg#check"/></svg><span>承認して固定する</span></button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-confirm" class="dlg" aria-labelledby="dlg-confirm-t">
+  <form method="dialog" class="dlg-body">
+    <h2 id="dlg-confirm-t"></h2>
+    <p class="hint" id="dlg-confirm-m"></p>
+    <div class="dlg-foot"><button class="btn" value="no">やめる</button><button class="btn danger" value="yes" id="dlg-confirm-ok"></button></div>
+  </form>
+</dialog>
+</body>
+</html>

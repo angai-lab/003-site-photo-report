@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "site-photo-report"
+version = "0.1.0"
+description = "現場の写真を整理して、報告書のPDFにする。手元のPCだけで動く小さなアプリ"
+requires-python = ">=3.11"
+# starlette / uvicorn: 画面とやり取りする小さなサーバー。python-multipart: 写真の受け取り。
+# pillow: 向きの補正・位置情報の除去・縮小。reportlab: PDF の組版。
+dependencies = [
+  "starlette==1.10.0",
+  "uvicorn==0.55.0",
+  "python-multipart==0.0.34",
+  "pillow==13.0.0",
+  "reportlab==5.1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27", "pypdf>=5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+photo_report = ["static/*", "static/fonts/*", "demo_photos/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

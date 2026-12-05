@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs><style>symbol{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+<symbol id="plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></symbol>
+<symbol id="search" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></symbol>
+<symbol id="gear" viewBox="0 0 20 20"><circle cx="10" cy="10" r="2.6"/><path d="M10 2.5v2.2M10 15.3v2.2M2.5 10h2.2M15.3 10h2.2M4.7 4.7l1.6 1.6M13.7 13.7l1.6 1.6M4.7 15.3l1.6-1.6M13.7 6.3l1.6-1.6"/></symbol>
+<symbol id="back" viewBox="0 0 20 20"><path d="M12 4.5 6.5 10l5.500 5.500"/></symbol>
+<symbol id="left" viewBox="0 0 20 20"><path d="M15.500 10h-11M8.500 5.500 4 10l4.500 4.500"/></symbol>
+<symbol id="right" viewBox="0 0 20 20"><path d="M4.500 10h11M11.500 5.500 16 10l-4.500 4.500"/></symbol>
+<symbol id="rotate" viewBox="0 0 20 20"><path d="M15.800 10a5.800 5.800 0 1 1-1.900-4.300"/><path d="M16.200 3.200v3.300h-3.300"/></symbol>
+<symbol id="trash" viewBox="0 0 20 20"><path d="M4 5.500h12M8 5.500V4h4v1.500M5.500 5.500l.7 10.500h7.600l.7-10.500M8.500 8.500v4.500M11.500 8.500v4.500"/></symbol>
+<symbol id="check" viewBox="0 0 20 20"><path d="m4.500 10.500 3.500 3.500 7.500-8"/></symbol>
+<symbol id="alert" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.200"/><path d="M10 6.300v4.500M10 13.500v.2"/></symbol>
+<symbol id="download" viewBox="0 0 20 20"><path d="M10 3.500v9M6.300 9 10 12.700 13.700 9M4 16h12"/></symbol>
+<symbol id="external" viewBox="0 0 20 20"><path d="M11 4h5v5M16 4l-7 7M8 5H4.500v10.500H15V12"/></symbol>
+<symbol id="image" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="1.500"/><circle cx="7.300" cy="8.200" r="1.300"/><path d="m3.500 14 4-3.700 3 2.700 2.500-2 3.500 3"/></symbol>
+<symbol id="grip" viewBox="0 0 20 20"><path d="M7.500 5.500v.1M12.500 5.500v.1M7.500 10v.1M12.500 10v.1M7.500 14.500v.1M12.500 14.500v.1" stroke-width="2.200"/></symbol>
+<symbol id="file" viewBox="0 0 20 20"><path d="M5.500 3h6L15 6.500V17H5.500zM11.500 3v3.500H15M8 10.500h4.500M8 13.500h4.500"/></symbol>
+<symbol id="table" viewBox="0 0 20 20"><rect x="3.500" y="4" width="13" height="12" rx="1"/><path d="M3.500 8h13M3.500 12h13M8.500 4v12"/></symbol>
+<symbol id="lock" viewBox="0 0 20 20"><rect x="4.500" y="9" width="11" height="7.500" rx="1.200"/><path d="M7 9V6.800a3 3 0 0 1 6 0V9"/></symbol>
+<symbol id="close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+</svg>
