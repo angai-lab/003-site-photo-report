@@ -1,7 +1,7 @@
 # 写真付きの報告書、案外すぐ出せる。
 
 > 案外。 / ANGAI. — 複雑な仕事を、シンプルに。
-> SOLUTION #003 / 記事: (公開後に追記)
+> SOLUTION #003 / 記事: https://note.com/angai_lab/n/n49fd476e69a8
 > 前の回: #002 請求書の確認、案外ラクにできる。 https://github.com/angai-lab/002-three-way-match
 
 ![案件の一覧](docs/images/screen-list.jpg)
