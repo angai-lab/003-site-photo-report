@@ -2,8 +2,8 @@
 
 > 案外。 / ANGAI. — 複雑な仕事を、シンプルに。
 > SOLUTION #003 / 記事: https://note.com/angai_lab/n/n49fd476e69a8
-> 前の回: #002 月600行の請求書、590行は合っている。AIは入口の1か所だけ https://github.com/angai-lab/002-three-way-match
-> 次の回: #004 日報は書いたのに、引き継がれない。AIは下読み、決めるのは主任 https://github.com/angai-lab/004-handover-check
+> 前の回: #002 請求書チェックの依頼をAIで解く。発注・納品と突き合わせる https://github.com/angai-lab/002-three-way-match
+> 次の回: #004 日報の引き継ぎ漏れ点検の依頼をAIで解く。朝のうちに拾う https://github.com/angai-lab/004-handover-check
 
 ![案件の一覧](docs/images/screen-list.jpg)
 
